@@ -1,0 +1,2 @@
+position,notional_inr,contract_fixed_rate,par_swap_rate,pv_fixed_inr,pv_floating_inr,swap_value_inr,swap_value_lakh
+PAY_FIXED_RECEIVE_FLOATING,100000000,0.07,0.0687282364886438,29356314.72219005,28822967.723739043,-533346.9984510057,-5.333469984510057
